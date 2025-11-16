@@ -579,6 +579,10 @@ inheriting from both `ReqwestGetUrlService`,
 `Sha3_256BitMessageDigestService`, but without the possibility of conflicting
 method names at the expense of more code.)
 
+See
+[Delegating Trait Implementation to a `struct` Member (Automatic Casting)](techniques/delegating-trait-impl-to-struct-member.md)
+for more on how transparent casting can be automated.
+
 ### Nameless Return Types
 
 Currently (in 2025) existing library functions, and common idioms, such as
